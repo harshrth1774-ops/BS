@@ -8,6 +8,7 @@ int fun(int arr[], int n, int k)
   }
   return arr[k];
 }
+
 int main()
 {
   int arr[]={2,3,4,7,11,12};
